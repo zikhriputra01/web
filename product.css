@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  background-image: url('Image/Background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-color: #000000;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* agar background tidak ikut zoom saat scroll */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+::-webkit-scrollbar {
+    display: none;
+}
+
+/* Lapisan overlay transparan agar background tidak terlalu terang */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: rgba(112, 112, 104, 0.325);
+  z-index: 0;
+  pointer-events: none;
+}
+
+header,
+main,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
+header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 2rem 4rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 2rem;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc70;
+}
+
+main {
+  flex: 1;
+  padding: 2rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background-color: rgba(0, 0, 0, 0.091);
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 1000px;
+  margin: 0 auto;
+  backdrop-filter: blur(6px);
+}
+
+.product {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem;
+  border-radius: 12px;
+  backdrop-filter: blur(3px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.product img {
+  width: 220px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0;
+}
+
+.product-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.product h2 {
+  font-size: 1.3rem;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.product p {
+  color: #f0f0f0;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* Tombol Buy */
+.buy-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #dbb95b, #844219);
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.4s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(255, 140, 66, 0.4);
+  max-width: fit-content;
+  -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.4s ease;
+  -moz-transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.4s ease;
+  -ms-transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.4s ease;
+  -o-transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.4s ease;
+}
+
+.buy-button:hover,
+.buy-button:focus {
+  transform: translateY(-3px) scale(1.03);
+  background: linear-gradient(135deg, #d5820e, #ce7f09);
+  box-shadow: 0 6px 16px rgba(255, 140, 66, 0.6);
+  outline: none;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #cccccc;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+  main {
+    padding: 2rem;
+  }
+
+  .product {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .product img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .product-text {
+    align-items: center;
+  }
+}

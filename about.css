@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  background: url('Image/Background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+header {
+  padding: 2rem 4rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffcc70;
+}
+
+main.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 4rem;
+  gap: 3rem;
+}
+
+.about-text {
+  max-width: 55%;
+}
+
+.about-text h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  margin-left: 13px;
+}
+
+.about-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  margin-left: 14px;
+}
+
+.about-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-wrapper {
+  position: relative;
+  overflow: visible;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.profile-wrapper:hover .profile-img {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.profile-img {
+  width: 300px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  object-fit: cover;
+  display: block;
+}
+
+.profile-caption {
+  position: absolute;
+  top: 0;
+  left: -55px;
+  writing-mode: sideways-lr;
+  text-orientation: mixed;
+  background-color: #9e3d00;
+  color: white;
+  padding: 1rem 0.6rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.05rem;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  z-index: 2;
+  transition: transform .3s ease, filter .3s ease;
+  -webkit-writing-mode: sideways-lr;
+  -ms-writing-mode: sideways-lr;
+  -webkit-transition: transform .3s ease, filter .3s ease;
+  -moz-transition: transform .3s ease, filter .3s ease;
+  -ms-transition: transform .3s ease, filter .3s ease;
+  -o-transition: transform .3s ease, filter .3s ease;
+}
+
+.profile-caption:hover {
+    transform: scale(1.03);
+    filter: drop-shadow(0 2px 15px rgba(0,0,0, .3));
+    -webkit-transform: scale(1.03);
+    -moz-transform: scale(1.03);
+    -ms-transform: scale(1.03);
+    -o-transform: scale(1.03);
+    -webkit-filter: drop-shadow(0 2px 15px rgba(0,0,0, .3));
+}
+
+
+.contact {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.contact p {
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}

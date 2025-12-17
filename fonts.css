@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'Montserrat Medium';
+    src: url(Fonts/Montserrat-Medium.ttf) format("Truetype");
+}
+@font-face {
+    font-family: 'Lovelo';
+    src: url(Fonts/Lovelo\ Black.otf) format("Opentype");
+}
+@font-face {
+    font-family: 'Quicksand';
+    src: url(Fonts/Quicksand-VariableFont_wght.ttf) format("Truetype");
+}
+@font-face {
+    font-family: 'Montaser Arabic';
+    src: url(Fonts/Montserrat-Arabic-Medium.otf) format("Opentype");
+}

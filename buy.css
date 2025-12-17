@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('Image/Background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-color: #1e1e1e;
+  color: white;
+  min-height: 100vh;
+}
+
+header {
+  padding: 2rem 4rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc70;
+}
+
+main.thank-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 100px); 
+  padding: 2rem;
+}
+
+
+.thank-box {
+  background-color: rgba(108, 105, 79, 0.75);
+  padding: 2.5rem 3rem;
+  border-radius: 16px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 60px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+
+.order-number {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  opacity: 0.8;
+}
+
+.thank-box h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+}
+
+.info-text {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.email-form {
+  display: flex;
+  gap: 0;
+  width: 100%;
+  max-width: 500px;
+}
+
+.email-form input {
+  flex: 1;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  background-color: #f0f0f0;
+  color: #333;
+  border-radius: 4px 0 0 4px;
+}
+
+.email-form button {
+  padding: 0 1.5rem;
+  background-color: #3a3a3a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+  transition: background 0.3s ease;
+}
+
+.email-form button:hover {
+  background-color: #222;
+}
+
+.furniture-image {
+  display: none;
+}
